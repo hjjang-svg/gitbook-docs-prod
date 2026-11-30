@@ -207,7 +207,7 @@
 * [**랜딩/이벤트 페이지의 내용과 소재 내용이 일치해야 해요**](https://toss-ads.gitbook.io/guide/review/creativeguide#landing-content)**.**
   * 랜딩/이벤트 페이지에서 확인할 수 없는 혜택이나 정보는 광고가 승인되지 않아요.
   * 가입 또는 응모와 같이 선행 조건이 따르는 혜택은 광고 문구 내에 반드시 명시해야만 사용할 수 있어요.
-* [**URL 주소는 반드시 영문으로 입력해 주세요**](https://app.gitbook.com/s/LDHAecJlxONGwColZozo/review/creativeguide#landing-and-deeplink)**.**
+* [**URL 주소는 반드시 영문으로 입력해 주세요**](../../review/creativeguide.md#landing-and-deeplink)**.**
   * 주소에 한글이 있으면 오류가 발생할 수 있어요.
   * 링크에 { } ^ # 기호가 있으면 반려될 수 있어요.
     * ^ 대신 \_(언더바)를 사용해 주세요.
