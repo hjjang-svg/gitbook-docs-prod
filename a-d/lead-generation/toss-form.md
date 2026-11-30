@@ -377,7 +377,7 @@
 * 앱스플라이어로 생성한 원링크를 제출할 경우, 파라미터가 단축되지 않은 원본 롱링크를 제출해 주세요.
 * 숏링크/단축 URL 형태는 사용할 수 없어요. (비틀리 포함)
 * 이 외의 사유로 CTA 링크에 이슈가 있다고 판단되는 경우, 링크 수정을 요청할 수 있어요.
-* 그 외 공통으로 적용되는 정책은 [소재별 심사 정책](https://app.gitbook.com/s/LDHAecJlxONGwColZozo/review/creativeguide#landing-and-deeplink)을 참고해 주세요.
+* 그 외 공통으로 적용되는 정책은 [소재별 심사 정책](../../review/creativeguide.md)을 참고해 주세요.
 {% endtab %}
 
 {% tab title="보조 문구" %}
