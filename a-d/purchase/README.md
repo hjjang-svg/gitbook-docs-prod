@@ -101,7 +101,7 @@ layout:
 3. 토스가 연결된 쇼핑몰의 구매 환경을 확인해요. 확인에 영업일 기준 최대 2일 정도 소요될 수 있어요.
 4. 확인이 끝나면 광고계정의 계정장과 에이전틱 커머스를 켠 구성원에게 연결 결과를 이메일과 알림으로 알려 드려요. 화면에서도 연결 결과를 확인할 수 있어요.
 
-<figure><img src="../../.gitbook/assets/agentic-commerce-2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (308).png" alt=""><figcaption></figcaption></figure>
 
 * **연결 성공:** **작동 중**으로 표시돼요. 에이전틱 커머스를 사용할 수 있는 상태예요.
 * **연결 실패:** **사용 불가**로 표시돼요.
