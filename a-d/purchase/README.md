@@ -94,14 +94,14 @@ layout:
 
 기능을 사용하려면 먼저 [상품 카탈로그를 등록](../../catalog/how-to.md)해 주세요. 에이전틱 커머스는 광고계정마다 설정할 수 있고, 기본으로 꺼져 있어요.
 
-<figure><img src="../../.gitbook/assets/에이전틱 커머스 - 1.png" alt="광고 관리 화면의 도구 탭에서 에이전틱 커머스 토글을 켜는 화면"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/agentic-commerce-1.png" alt="도구 탭에서 에이전틱 커머스 토글을 켜는 화면"><figcaption></figcaption></figure>
 
-1. 광고 관리 화면의 **도구** 탭에서 **에이전틱 커머스 토글**을 켜 주세요.
+1. 화면 왼쪽 상단의 카탈로그 이름을 누른 뒤 **도구** 탭에서 **에이전틱 커머스 토글**을 켜 주세요.
 2. 기능 안내를 읽고 사용에 동의해 주세요.
 3. 토스가 연결된 쇼핑몰의 구매 환경을 확인해요. 확인에 영업일 기준 최대 2일 정도 소요될 수 있어요.
-4. 확인이 끝나면 화면에서 연결 결과를 확인해 주세요.
+4. 확인이 끝나면 광고계정의 계정장과 에이전틱 커머스를 켠 구성원에게 연결 결과를 이메일과 알림으로 알려 드려요. 화면에서도 연결 결과를 확인할 수 있어요.
 
-<figure><img src="../../.gitbook/assets/에이전틱 커머스 - 2 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/agentic-commerce-2.png" alt=""><figcaption></figcaption></figure>
 
 * **연결 성공:** **작동 중**으로 표시돼요. 에이전틱 커머스를 사용할 수 있는 상태예요.
 * **연결 실패:** **사용 불가**로 표시돼요.
@@ -123,7 +123,7 @@ layout:
 
 #### 사용 중지하기 <a href="#stop-using" id="stop-using"></a>
 
-광고 관리 화면의 **도구** 탭에서 **에이전틱 커머스 토글**을 꺼 주세요.
+화면 왼쪽 상단의 카탈로그 이름을 누른 뒤 **도구** 탭에서 **에이전틱 커머스 토글**을 꺼 주세요.
 
 ### 캠페인 만들기 <a href="#catalog-create-campaign" id="catalog-create-campaign"></a>
 
