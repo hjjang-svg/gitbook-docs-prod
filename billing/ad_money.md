@@ -51,8 +51,6 @@ layout:
   * 무상머니는 광고계정의 모든 캠페인에 함께 쓰여요. 특정 캠페인을 골라서 쓸 수는 없어요.
   * 특정 캠페인에만 쓸 수 있는 광고비는 무상머니와 별도로 지급되는 쿠폰(전용 무상머니)이에요. 쿠폰은 무상머니 잔액에 포함되지 않고, \[쿠폰함]에서 따로 확인해요. [쿠폰 알아보기](coupon.md#about-coupon)
 
-<figure><img src="../.gitbook/assets/01_이미지_비즈머니란.png" alt=""><figcaption></figcaption></figure>
-
 ***
 
 ### **비즈머니 관리** <a href="#bizmoney-history" id="bizmoney-history"></a>
@@ -83,7 +81,7 @@ layout:
 {% endstep %}
 
 {% step %}
-충전 금액 선택후 \[다음] 클릭 → 결제 방법 \[가상계좌] or \[카드번호 결제] or \[토스 페이] 선택
+충전 금액 선택후 \[다음] 클릭 → 결제 방법 \[가상계좌], \[카드번호 결제], \[토스 페이] 중 하나 선택
 
 <figure><img src="../.gitbook/assets/3. 광고비 충전 방법.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
@@ -136,7 +134,7 @@ layout:
 
 <figure><img src="../.gitbook/assets/7. 환불요청.png" alt=""><figcaption></figcaption></figure>
 
-* 비즈머니 환불 권한은 비즈니스 월렛 정책을 따라요. '[비즈니스 월렛 가이드](https://business-wallet.gitbook.io/guide/money/withdraw)'
+* 비즈머니 환불 권한은 비즈니스 월렛 정책을 따라요. 자세한 내용은 [비즈니스 월렛 가이드](https://business-wallet.gitbook.io/guide/money/withdraw)를 참고하세요.
   * 환불 요청: 마스터회원과 멤버회원 모두 가능해요.
   * 환불 계좌 등록, 변경: 마스터회원만 가능해요.
 * **집행 중이거나 집행 완료된 광고의 비용이 모두 확정된 이후에만 환불을 요청할 수 있어요.**
