@@ -2,12 +2,12 @@
 
 * [토스애즈 바로가기](https://ads-platform.toss.im/)
 
-## 토스애즈 시작하기 <a href="#intro" id="intro"></a>
+## <i class="fa-hand-wave">:hand-wave:</i> 토스애즈 시작하기 <a href="#intro" id="intro"></a>
 
 * [토스애즈를 소개해요](README.md "토스애즈 알아보기")
 * [토스애즈 TEP 에이전시](intro/agency.md)
 
-## 광고계정 만들기 <a href="#account" id="account"></a>
+## <i class="fa-user-vneck">:user-vneck:</i> 광고계정 만들기 <a href="#account" id="account"></a>
 
 * [광고계정 준비하기](account/account.md)
 * [회원가입과 로그인](account/account-1.md)
@@ -15,7 +15,7 @@
 * [광고계정 생성·운영](account/ad-account/README.md)
   * [광고계정 이관](account/ad-account/control.md)
 
-## 디스플레이 광고 만들기 <a href="#a-d" id="a-d"></a>
+## <i class="fa-star-shooting">:star-shooting:</i> 디스플레이 광고 만들기 <a href="#a-d" id="a-d"></a>
 
 * [디스플레이 광고 알아보기](a-d/display-ads.md)
 * [구매 유도하기](a-d/purchase/README.md)
@@ -55,7 +55,7 @@
 * [유용한 기능](a-d/features.md)
 * [성과 보기](a-d/performance.md)
 
-## 리워드 광고 만들기 <a href="#reward" id="reward"></a>
+## <i class="fa-mobile">:mobile:</i> 리워드 광고 만들기 <a href="#reward" id="reward"></a>
 
 * [리워드 광고 알아보기](reward/reward-ads.md)
 * [머니알림](reward/money-notifications/README.md)
@@ -84,13 +84,13 @@
   * [소재 가이드](reward/visitmission-collabo/guide.md)
   * [성과 보기](reward/visitmission-collabo/data.md)
 
-## 카탈로그 연동하기 <a href="#catalog" id="catalog"></a>
+## <i class="fa-album-collection">:album-collection:</i> 카탈로그 연동하기 <a href="#catalog" id="catalog"></a>
 
 * [카탈로그 연동 가이드](catalog/how-to.md)
 * [카탈로그 연동 스펙](catalog/spec.md)
 * [카탈로그 문제 해결하기](catalog/troubleshooting.md)
 
-## 전환·추적 연동하기 <a href="#tracking" id="tracking"></a>
+## <i class="fa-tags">:tags:</i> 전환·추적 연동하기 <a href="#tracking" id="tracking"></a>
 
 * [광고 성과 측정 연동 알아보기](tracking/integration.md)
 * [전환 추적 코드 관리](tracking/tag/README.md)
@@ -114,7 +114,7 @@
   * [픽셀 이벤트 테스트 가이드](tracking/tosspixel/pixel_event_test.md)
 * [잠재고객 모으기 웹훅 연동 가이드](tracking/webhook.md)
 
-## 타겟 설정하기 <a href="#targeting" id="targeting"></a>
+## <i class="fa-bullseye-pointer">:bullseye-pointer:</i> 타겟 설정하기 <a href="#targeting" id="targeting"></a>
 
 * [타겟 설정 알아보기](targeting/resources.md)
 * [광고 반응 타겟 설정](targeting/retarget.md)
@@ -122,7 +122,7 @@
 * [고객 목록 타겟 설정](targeting/list.md)
 * [타겟 조합·제외](targeting/combinations.md)
 
-## 심사·운영 정책 확인하기 <a href="#review" id="review"></a>
+## <i class="fa-user-magnifying-glass">:user-magnifying-glass:</i> 심사·운영 정책 확인하기 <a href="#review" id="review"></a>
 
 * [심사·운영 정책 알아보기](review/policy.md)
 * [광고 불가 업종 안내](review/restrictedindustry.md)
@@ -132,12 +132,12 @@
 * [카탈로그 운영·심사 정책](review/catalog.md)
 * [서비스 운영 정책](review/policy-1.md)
 
-## 성과 확인하기 <a href="#reports" id="reports"></a>
+## <i class="fa-medal">:medal:</i> 성과 확인하기 <a href="#reports" id="reports"></a>
 
 * [광고 성과 확인하기](reports/performance.md)
 * [맞춤 보고서](reports/report.md)
 
-## 광고비 결제·정산하기 <a href="#billing" id="billing"></a>
+## <i class="fa-receipt">:receipt:</i> 광고비 결제·정산하기 <a href="#billing" id="billing"></a>
 
 * [광고비 결제·정산 알아보기](billing/adjustment.md)
 * [비즈머니 관리](billing/ad_money.md)
