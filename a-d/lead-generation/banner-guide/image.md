@@ -44,7 +44,7 @@
 
 <figure><img src="../../../.gitbook/assets/이미지배너 - 가로형 (3).png" alt=""><figcaption><p>이미지 : 가로형</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/이미지배너 - 1_1 (1).png" alt=""><figcaption><p>이미지 : 1:1</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/이미지배너 - 1_1 (1).png" alt=""><figcaption><p>이미지 : 정사각형</p></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/이미지배너 - 세로형 (1).png" alt=""><figcaption><p>이미지 : 세로형</p></figcaption></figure>
 
