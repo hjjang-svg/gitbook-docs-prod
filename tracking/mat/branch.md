@@ -63,7 +63,13 @@ Ad Partners → \[Toss]앱 검색 → Account Settings 탭
 
 <figure><img src="https://1103230780-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6C6VnjnrKC0ixISOKw0d%2Fuploads%2Fl7wYJh4z9CssyAZ2DBlN%2F%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202025-05-08%20%EC%98%A4%ED%9B%84%206.51.49.png?alt=media&#x26;token=079ccadc-0a21-4af4-baf2-6d56530f3039" alt=""><figcaption></figcaption></figure>
 
-Ad Account Information > Tracking Code에 토스 플랫폼에서 발급받은 전환 추적 코드 ID를 넣어주세요.
+Ad Account Information  Tracking Code에 토스 플랫폼에서 발급받은 전환 추적 코드 ID를 넣어주세요.
+
+{% hint style="info" %}
+iOS 앱을 연동한다면 브랜치에서 **PAM for Advertisers**와 **PAM for Publishers**가 모두 켜져 있는지 확인해 주세요.
+
+* 두 설정이 모두 켜져 있어야 ATT에 동의하지 않은 유저의 전환도 확인할 수 있고, 토스애즈와 브랜치 대시보드의 성과가 정확하게 맞아요.
+{% endhint %}
 
 상세한 가이드는 [Branch 연동 가이드](https://help.branch.io/marketer-hub/docs/ad-partner-integration-guide)를 참고해주세요.
 {% endstep %}
