@@ -130,7 +130,7 @@
 * [소재별 심사 정책](review/creativeguide.md)
 * [업종별 심사 정책](review/industryguide.md)
 * [카탈로그 운영·심사 정책](review/catalog.md)
-* [앱 설치 유도하기 운영·심사 정책](review/undefined.md)
+* [앱 설치 유도하기 운영 정책](review/undefined.md)
 * [서비스 운영 정책](review/policy-1.md)
 
 ## <i class="fa-medal">:medal:</i> 성과 확인하기 <a href="#reports" id="reports"></a>
