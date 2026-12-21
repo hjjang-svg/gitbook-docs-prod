@@ -144,7 +144,7 @@
 | 유형      | 메인 타이틀 (고정)   | 이럴 때 선택해요                     |
 | ------- | ------------- | ----------------------------- |
 | **혜택**  | 이런 혜택을 드려요    | 이벤트 참여로 유저가 받는 혜택이 있을 때       |
-| **일반**  | 자세히 상담 받아 보세요 | 유저에게 상담을 제공할 때                |
+| **상담**  | 자세히 상담 받아 보세요 | 유저에게 상담을 제공할 때                |
 | **기타**  | 이런 점이 좋아요     | '혜택'이나 '상담'으로 설명하기 어려운 서비스일 때 |
 
 <figure><img src="https://1103230780-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6C6VnjnrKC0ixISOKw0d%2Fuploads%2F0d1R1SgZkUWaZzOQSxcx%2Fimage.png?alt=media&#x26;token=57e2fdf8-508c-4759-a2ed-8a127ee3d82f" alt="소개 화면 유형 선택"><figcaption></figcaption></figure>
