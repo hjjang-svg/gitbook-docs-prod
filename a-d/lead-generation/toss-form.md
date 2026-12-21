@@ -147,7 +147,7 @@
 | **상담**  | 자세히 상담 받아 보세요 | 유저에게 상담을 제공할 때                |
 | **기타**  | 이런 점이 좋아요     | '혜택'이나 '상담'으로 설명하기 어려운 서비스일 때 |
 
-<figure><img src="https://1103230780-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6C6VnjnrKC0ixISOKw0d%2Fuploads%2F0d1R1SgZkUWaZzOQSxcx%2Fimage.png?alt=media&#x26;token=57e2fdf8-508c-4759-a2ed-8a127ee3d82f" alt="소개 화면 유형 선택"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Frame 67 (1).png" alt=""><figcaption></figcaption></figure>
 {% endtab %}
 
 {% tab title="안내 문구" %}
