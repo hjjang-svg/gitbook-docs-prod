@@ -21,7 +21,7 @@ layout:
     visible: true
 ---
 
-# URL 설정 가이드
+# MMP 링크 설정
 
 앱 설치 유도하기 광고에는 광고 성과 측정에 필요한 값이 포함된 MMP 트래킹 링크가 필요해요.
 
@@ -135,7 +135,7 @@ Custom link로 만드는 경우 **Engage → OneLink management → 사용할 �
 | 권장 | af\_ad                 | {CREATIVE\_NAME}      |
 | 권장 | c                      | {CAMPAIGN\_NAME}      |
 
-[토스애즈 AppsFlyer 가이드](../../tracking/mat/appsflyer "relative-link") · [OneLink template 설정](https://support.appsflyer.com/hc/en-us/articles/207032246-Create-a-OneLink-template) · [OneLink 링크 생성](https://support.appsflyer.com/hc/en-us/articles/208874366-Create-deep-linking-and-redirection-links-for-your-campaigns-with-OneLink)
+[토스애즈 AppsFlyer 가이드](../../tracking/mat/appsflyer.md) · [OneLink template 설정](https://support.appsflyer.com/hc/en-us/articles/207032246-Create-a-OneLink-template) · [OneLink 링크 생성](https://support.appsflyer.com/hc/en-us/articles/208874366-Create-deep-linking-and-redirection-links-for-your-campaigns-with-OneLink)
 {% endtab %}
 
 {% tab title="Adjust" %}
@@ -161,7 +161,7 @@ Campaign Lab → Partners에서 Toss 연동을 확인하고 토스용 기본 클
 
 Adjust의 .[go.link](http://go.link)·.[adj.st](http://adj.st) 발급 결과에 adj\_·adjust\_ 접두어가 있다면 발급된 형식을 유지해요. 표와 달라 보인다는 이유만으로 접두어를 지우거나 같은 값을 추가하지 않아요. URL에 보이지 않는 설정은 원래 링크나 발급 설정에서 확인해요.
 
-[토스애즈 Adjust 가이드](../../tracking/mat/adjust "relative-link") · [Link parameters](https://help.adjust.com/en/article/link-parameters) · [Deep link generator](https://help.adjust.com/en/article/deep-link-generator)
+[토스애즈 Adjust 가이드](../../tracking/mat/adjust.md) · [Link parameters](https://help.adjust.com/en/article/link-parameters) · [Deep link generator](https://help.adjust.com/en/article/deep-link-generator)
 {% endtab %}
 
 {% tab title="Airbridge" %}
@@ -192,7 +192,7 @@ Adjust의 .[go.link](http://go.link)·.[adj.st](http://adj.st) 발급 결과에 
 
 /toss는 URL 경로예요. path=/toss 같은 별도 파라미터를 추가하지 않아요.
 
-[토스애즈 Airbridge 가이드](../../tracking/mat/airbridge "relative-link") · [딥링크 설정](https://help.airbridge.io/ko/guides/retargeting-with-deep-links)
+[토스애즈 Airbridge 가이드](../../tracking/mat/airbridge.md) · [딥링크 설정](https://help.airbridge.io/ko/guides/retargeting-with-deep-links)
 {% endtab %}
 
 {% tab title="Branch" %}
@@ -224,7 +224,7 @@ Adjust의 .[go.link](http://go.link)·.[adj.st](http://adj.st) 발급 결과에 
 
 항목 이름의 $·\~와 매크로 대소문자를 유지해요. Validate & Share 통과 후에도 실제 기기에서 테스트해요.
 
-[토스애즈 Branch 가이드](../../tracking/mat/branch "relative-link") · [Ad Links](https://help.branch.io/marketer-hub/ad-links) · [Routing 설정](https://help.branch.io/account-hub/link-routing-rules-new)
+[토스애즈 Branch 가이드](../../tracking/mat/branch.md) · [Ad Links](https://help.branch.io/marketer-hub/ad-links) · [Routing 설정](https://help.branch.io/account-hub/link-routing-rules-new)
 {% endtab %}
 
 {% tab title="Singular" %}
@@ -255,7 +255,7 @@ Adjust의 .[go.link](http://go.link)·.[adj.st](http://adj.st) 발급 결과에 
 | 권장 | pcrn                 | {CREATIVE\_NAME}               |
 | 권장 | pscn                 | {ADGROUP\_NAME}                |
 
-[토스애즈 Singular 가이드](../../tracking/mat/singular "relative-link") · [Tracking Links 생성](https://support.singular.net/hc/en-us/articles/13000445013531-How-to-Build-Tracking-Links) · [딥링크 설정](https://support.singular.net/hc/en-us/articles/360050910891-How-to-Configure-Deep-Links)
+[토스애즈 Singular 가이드](../../tracking/mat/singular.md) · [Tracking Links 생성](https://support.singular.net/hc/en-us/articles/13000445013531-How-to-Build-Tracking-Links) · [딥링크 설정](https://support.singular.net/hc/en-us/articles/360050910891-How-to-Configure-Deep-Links)
 {% endtab %}
 
 {% tab title="DFINERY" %}
@@ -297,7 +297,7 @@ Adjust의 .[go.link](http://go.link)·.[adj.st](http://adj.st) 발급 결과에 
 | 권장 | cb\_3       | {CREATIVE\_NAME}      |
 | 권장 | m\_adgroup  | {ADGROUP\_NAME}       |
 
-[토스애즈 DFINERY 가이드](../../tracking/mat/dfinery "relative-link") · [Ad Landing Settings](https://help.dfinery.io/hc/ko/articles/360003394433) · [캠페인·Tracking Link 발급](https://help.dfinery.io/hc/ko/articles/360024465693)
+[토스애즈 DFINERY 가이드](../../tracking/mat/dfinery.md) · [Ad Landing Settings](https://help.dfinery.io/hc/ko/articles/360003394433) · [캠페인·Tracking Link 발급](https://help.dfinery.io/hc/ko/articles/360024465693)
 {% endtab %}
 {% endtabs %}
 
