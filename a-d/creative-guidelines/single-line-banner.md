@@ -43,7 +43,7 @@ layout:
 {% endtab %}
 
 {% tab title="제작 기준" %}
-<table data-header-hidden><thead><tr><th width="222.38104248046875">규칙</th><th>내용</th></tr></thead><tbody><tr><td><strong>일반</strong></td><td><ul><li>혜택이나 정보가 드러나는 이미지를 써 주세요.</li><li>크기와 밀도가 적절한 이미지를 권장해요.</li></ul></td></tr><tr><td><strong>불쾌감 ・ 시각적 피로함</strong></td><td><p>아래 이미지는 쓸 수 없어요.</p><ul><li>불쾌감이나 혐오감을 주는 이미지</li><li>브랜드와 상관없이 붉은 톤이나 형광빛 고채도 색상을 쓴 이미지</li></ul></td></tr><tr><td><strong>가독성 ・ 문구 과다</strong></td><td><ul><li>문구가 너무 많아 무슨 뜻인지 알아볼 수 없는 이미지는 쓸 수 없어요.</li><li>⚠️ 한 줄 배너 이미지에는 문구를 넣지 않는 것을 권장해요. 실제 기기 화면에서는 이미지가 작게 보여서 문구의 뜻이 전달되지 않을 수 있기 때문이에요.</li></ul></td></tr><tr><td><strong>과한 크롭 ・ 클로즈업</strong></td><td><p>아래 이미지는 쓸 수 없어요.</p><ul><li>과하게 자르거나 확대한 이미지</li><li>여러 장으로 분할한 이미지</li></ul></td></tr><tr><td><strong>내부 서비스로 오인</strong></td><td><p>토스의 서비스, 알림, 프로모션으로 오해할 수 있는 이미지는 쓸 수 없어요.</p><ul><li>서비스나 알림 아이콘과 비슷한 이미지</li><li>토스 화면을 캡처하거나 그대로 재현한 이미지</li><li>사전 협의 없이 토스의 브랜드명이나 로고를 쓴 이미지</li></ul></td></tr><tr><td><strong>광고 고지 문구(심의필)</strong></td><td><ul><li>심의필 고지 문구가 필요하면 광고 고지 문구란에 적어 주세요. 적은 내용은 배너에 자동으로 반영돼요. (최대 110자)</li></ul></td></tr></tbody></table>
+<table data-header-hidden><thead><tr><th width="222.38104248046875">규칙</th><th>내용</th></tr></thead><tbody><tr><td><strong>일반</strong></td><td><ul><li>혜택이나 정보가 드러나는 이미지를 써 주세요.</li><li>크기와 밀도가 적절한 이미지를 권장해요.</li></ul></td></tr><tr><td><strong>불쾌감 ・ 시각적 피로함</strong></td><td><p>아래 이미지는 쓸 수 없어요.</p><ul><li>불쾌감이나 혐오감을 주는 이미지</li><li>브랜드와 상관없이 붉은 톤이나 형광빛 고채도 색상을 쓴 이미지</li></ul></td></tr><tr><td><strong>가독성 ・ 문구 과다</strong></td><td><ul><li>문구가 너무 많아 무슨 뜻인지 알아볼 수 없는 이미지는 쓸 수 없어요.</li><li>⚠️ 한 줄 배너 이미지에는 문구를 넣지 않는 것을 권장해요. 실제 기기 화면에서는 이미지가 작게 보여서 문구의 뜻이 전달되지 않을 수 있기 때문이에요.</li></ul></td></tr><tr><td><strong>과한 크롭 ・ 클로즈업</strong></td><td><p>아래 이미지는 쓸 수 없어요.</p><ul><li>과하게 자르거나 확대한 이미지</li><li>여러 장으로 분할한 이미지</li></ul></td></tr><tr><td><strong>내부 서비스로 오인</strong></td><td><p>토스의 서비스, 알림, 프로모션으로 오해할 수 있는 이미지는 쓸 수 없어요.</p><ul><li>서비스나 알림 아이콘과 비슷한 이미지</li><li>토스 화면을 캡처하거나 그대로 재현한 이미지</li><li>사전 협의 없이 토스의 브랜드명이나 로고를 쓴 이미지</li></ul></td></tr><tr><td><strong>광고 고지 문구(심의필)</strong></td><td><ul><li>심의필 고지 문구가 필요하면 광고 고지 문구란에 적어 주세요. 적은 내용은 배너에 자동으로 반영돼요.</li><li>최대 110자까지 쓸 수 있어요. 80자를 초과하면 광고가 일부 지면에 노출되지 않을 수 있어요.</li></ul></td></tr></tbody></table>
 {% endtab %}
 {% endtabs %}
 
@@ -162,7 +162,7 @@ layout:
 
 #### 공통 <a href="#disclosure-common" id="disclosure-common"></a>
 
-<table><thead><tr><th width="173.34893798828125">규칙</th><th>내용</th></tr></thead><tbody><tr><td><strong>한 줄 배너</strong></td><td><ul><li><a href="../../review/industryguide.md">업종별 심사 가이드</a>에 따라 심의필을 제출해야 하면 <code>광고 고지 문구란</code>에 적어 주세요. 적은 내용은 배너에 자동으로 반영돼요.</li><li>최대 110자까지 쓸 수 있어요.</li></ul></td></tr></tbody></table>
+<table><thead><tr><th width="173.34893798828125">규칙</th><th>내용</th></tr></thead><tbody><tr><td><strong>한 줄 배너</strong></td><td><ul><li><a href="../../review/industryguide.md">업종별 심사 가이드</a>에 따라 심의필을 제출해야 하면 <code>광고 고지 문구란</code>에 적어 주세요. 적은 내용은 배너에 자동으로 반영돼요.</li><li>최대 110자까지 쓸 수 있어요. 80자를 초과하면 광고가 일부 지면에 노출되지 않을 수 있어요.</li></ul></td></tr></tbody></table>
 
 ## 연결 URL <a href="#landing-url" id="landing-url"></a>
 
