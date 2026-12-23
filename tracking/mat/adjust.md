@@ -74,7 +74,7 @@ Campaign Lab → Partners 선택
 
 <figure><img src="https://1103230780-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6C6VnjnrKC0ixISOKw0d%2Fuploads%2Fvul0kCUgyowP77WZKYed%2Ftoss-ads-01.png?alt=media&#x26;token=482c8c51-b722-456a-bab6-c1ae881cfe6b" alt=""><figcaption></figcaption></figure>
 
-우측 상단 New Partner 버튼 선택 → \[Toss]앱 검색
+우측 상단 New Partner 버튼 선택 → \[Toss] 앱 검색
 {% endstep %}
 
 {% step %}
@@ -109,7 +109,7 @@ Campaign Lab → Partners 선택
 
 Adjust 이벤트 라벨은 Adjust에서 사용 중인 기본 명칭으로 기재되었어요. 자사 서비스에서 발생하는 이벤트를 기준으로 [토스애즈의 표준이벤트](../tag/tracked-events.md)와 가장 적절한 이벤트에 매핑해 주세요.
 
-**구매 유도하기(카탈로그 연동)**&#xB97C; 운영한다면 상품 정보(product)를 받기 위해 토스애즈와 따로 연동해야 해요. 구매 이벤트에서 product\_id로 쓰는 파라미터를 미리 확인해 담당 AM에게 알려 주세요.
+**구매 유도하기(카탈로그 연동)**&#xB97C; 운영한다면 상품 정보(product)를 받기 위해 토스애즈와 따로 연동해야 해요. 구매 이벤트에서 product\_id로 쓰는 파라미터를 미리 확인해 토스애즈 담당자 또는 채널톡으로 알려 주세요.
 {% endhint %}
 
 ***

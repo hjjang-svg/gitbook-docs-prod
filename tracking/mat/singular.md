@@ -41,7 +41,7 @@ layout:
 
 <figure><img src="https://1103230780-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F6C6VnjnrKC0ixISOKw0d%2Fuploads%2F3SwplSSfnwMqOrPxQpjJ%2F%E1%84%83%E1%85%A9%E1%86%BC%E1%84%8B%E1%85%B4%20%E1%84%86%E1%85%B5%E1%86%BE%20%E1%84%8F%E1%85%A9%E1%84%83%E1%85%B3%20%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC-3.png?alt=media&#x26;token=ca7d400f-a986-4e16-aa13-e96839f43d33" alt=""><figcaption></figcaption></figure>
 
-코드 명과 연동 방식, 연동 업체를 선택하여 코드를 생성하고 생성한 전환 추적 코드 ID를 복사해주세요.
+코드명과 연동 방식, 연동 업체를 선택하여 코드를 생성하고 생성한 전환 추적 코드 ID를 복사해주세요.
 {% endstep %}
 {% endstepper %}
 
@@ -55,13 +55,13 @@ layout:
 
 싱귤러 연동 링크 생성은 아래 경로에서 가능해요.
 
-Attribution → Partner Management 메뉴 선택 → Add a Partner 버튼을 클릭 → \[Toss]앱 검색
+Attribution → Partner Management 메뉴 선택 → Add a Partner 버튼을 클릭 → \[Toss] 앱 검색
 {% endstep %}
 
 {% step %}
 **연동 활성화**
 
-Partner Configuration > Attribution Postback & Settings > Tracking Code 에 토스 플랫폼에서 발급받은 전환추적코드 ID를 넣어주세요.
+Partner Configuration > Attribution Postback & Settings > Tracking Code에 토스 플랫폼에서 발급받은 전환추적코드 ID를 넣어주세요.
 
 상세한 가이드는 [Singular 연동 가이드](https://support.singular.net/hc/en-us/articles/360053018851-How-to-Configure-Partner-Settings-and-Postbacks)를 참고해주세요.
 {% endstep %}
@@ -88,7 +88,7 @@ Partner Configuration > Attribution Postback & Settings > Tracking Code 에 토�
 
 Singular 이벤트 라벨은 Singular에서 사용 중인 기본 명칭으로 기재되었어요. 자사 서비스에서 발생하는 이벤트를 기준으로 [토스애즈의 표준이벤트](../tag/tracked-events.md)와 가장 적절한 이벤트에 매핑해 주세요.
 
-**구매유도하기(카탈로그 연동)** 운영하는 경우, product 정보 수집에 대한 토스애즈와의 개별 연동이 필요합니다. 구매 이벤트의 product\_id 에 해당 하는 파라미터를 사전에 확인 및 공유 부탁드립니다.
+**구매 유도하기(카탈로그 연동)**&#xB97C; 운영한다면 상품 정보(product)를 받기 위해 토스애즈와 따로 연동해야 해요. 구매 이벤트에서 product\_id로 쓰는 파라미터를 미리 확인해 토스애즈 담당자 또는 채널톡으로 알려 주세요.
 {% endhint %}
 
 ***
