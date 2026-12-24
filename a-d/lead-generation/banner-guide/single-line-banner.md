@@ -163,10 +163,10 @@
 
 ## 설문형 <a href="#survey" id="survey"></a>
 
-설문형은 리드폼 1번 질문을 배너 제목으로 보여 주는 문구 유형이에요. 광고 이미지 없이 브랜드명, 질문, 문구로 구성돼요.
+설문형은 토스 리드폼을 쓸 때, 첫 질문을 배너로 보여 주는 유형이에요.
 
 {% hint style="info" %}
-토스 리드폼을 연결한 문구 소재는 따로 고르지 않아도 설문형으로 노출될 수 있어요. 외부 URL을 연결한 소재는 설문형으로 노출되지 않아요.
+외부 URL을 연결한 소재는 설문형으로 노출되지 않아요.
 {% endhint %}
 
 **설문형 노출 방법**
@@ -183,6 +183,8 @@
 
 **노출 구성**
 
+<figure><img src="../../../.gitbook/assets/설문형 예시-my0hry0rtpci8.png" alt=""><figcaption></figcaption></figure>
+
 <table><thead><tr><th width="180">영역</th><th>들어가는 내용</th><th>작성 기준</th></tr></thead><tbody><tr><td><strong>브랜드명</strong></td><td>소재 설정의 브랜드명 입력란</td><td>브랜드명이나 서비스·제품명, 최대 20자. 랜딩 페이지에서 확인할 수 있는 실제 이름만 쓸 수 있어요.</td></tr><tr><td><strong>질문 (제목)</strong></td><td>리드폼 1번 질문</td><td>공백 포함 최대 30자. 길면 줄을 바꿔 모두 보여요.</td></tr><tr><td><strong>주요 문구 · 보조 문구</strong></td><td>소재에 입력한 문구. 질문 아래에 한 줄로 이어져 보여요.</td><td>위 문구 기준과 같아요. (각 5~18자)</td></tr><tr><td><strong>선택지 (객관식일 때)</strong></td><td>1번 질문의 답변</td><td>답변 하나에 최대 18자. 배너에는 4개까지 보여요. 답변이 5개 이상이면 4번째 칸이 <strong>기타</strong>로 바뀌니, 많이 고를 답을 앞에 두세요.</td></tr><tr><td><strong>버튼</strong></td><td>객관식: 선택지를 고르면 <strong>자세히 보기</strong> / 그 밖의 유형: <strong>답변하기</strong></td><td>정해져 있어서 바꿀 수 없어요.</td></tr><tr><td><strong>광고 고지 문구</strong></td><td>소재와 리드폼의 광고 고지 문구</td><td>아래 광고 고지 문구 참고</td></tr></tbody></table>
 
 **질문 · 선택지 작성 기준**
@@ -194,10 +196,6 @@
 {% hint style="info" %}
 1:1 이미지와 함께 질문을 보여 주고 싶다면 이미지 유형의 [정사각형2](image.md#square-2)를 확인해 주세요. 정사각형2는 1번 질문이 객관식일 때만 쓸 수 있어요.
 {% endhint %}
-
-<figure><img src="../../../.gitbook/assets/설문형 예시-my0hry0rtpci8.png" alt=""><figcaption></figcaption></figure>
-
-<table><thead><tr><th width="180"></th><th>문구 유형 > 설문형</th><th>이미지 유형 > 정사각형2</th></tr></thead><tbody><tr><td><strong>광고 이미지</strong></td><td>없어요.</td><td>1:1, 1000*1000px 이상</td></tr><tr><td><strong>리드폼 1번 질문 유형</strong></td><td>상관없어요. 객관식이 아니면 <strong>답변하기</strong> 버튼이 보여요.</td><td>객관식만</td></tr><tr><td><strong>브랜드명</strong></td><td>배너 맨 위</td><td>따로 안 보여요.</td></tr><tr><td><strong>버튼</strong></td><td><strong>자세히 보기</strong> 또는 <strong>답변하기</strong></td><td>없음 (배너를 누르면 리드폼으로)</td></tr><tr><td><strong>광고 고지 문구</strong></td><td>소재 심의필, 리드폼 심의필 순으로 배너 아래</td><td>소재 심의필은 이미지 안에, 리드폼 문구는 질문 카드 아래</td></tr></tbody></table>
 
 ## 광고 고지 문구(심의필) <a href="#disclosure" id="disclosure"></a>
 

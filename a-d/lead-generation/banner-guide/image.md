@@ -199,14 +199,12 @@
 정사각형2는 1:1 이미지와 함께 리드폼 1번 질문과 선택지를 보여 주는 이미지 유형이에요. **토스 리드폼을 연결한 소재에서만** 쓸 수 있어요.
 
 {% hint style="warning" %}
-아래 표는 **다른 이미지 유형과 다르게 적용되는 것만** 모았어요. 표에 없는 기준(주요 문구 최대 28자·한 줄 14자, 보조 문구 최대 18자 등)은 이 페이지의 공통 기준을 따라요.
+아래 표는 **다른 이미지 유형과 다르게 적용되는 것만** 정리했어요. 표에 없는 기준(문구, 심의필 정책 등)은 이 페이지의 공통 기준을 따라요.
 {% endhint %}
-
-<table><thead><tr><th width="220">항목</th><th>정사각형2에서 다른 점</th></tr></thead><tbody><tr><td><strong>노출 조건</strong></td><td>리드폼 1번 질문이 <strong>객관식</strong>일 때만 정사각형2로 보여요. 객관식이 아니면 정사각형2로는 노출되지 않아요. 다른 이미지 유형으로는 그대로 노출돼요.</td></tr><tr><td><strong>브랜드명</strong></td><td>입력한 브랜드명과 브랜드 로고가 보이지 않아요. 주요·보조 문구나 이미지 안에 브랜드명을 꼭 넣어 주세요.</td></tr><tr><td><strong>질문, 선택지</strong></td><td>리드폼 1번 질문과 답변이 보여요. 질문은 <strong>객관식만</strong> 쓸 수 있어요. 답변은 4개까지 보이고, 5개 이상이면 4번째 칸이 <strong>기타</strong>로 바뀌어요. 작성 기준은 <a href="single-line-banner.md#survey">문구 유형 > 설문형</a>과 같아요.</td></tr><tr><td><strong>광고 고지 문구(심의필)</strong></td><td>소재의 심의필은 지금처럼 이미지 안에 직접 넣어 주세요. 리드폼의 광고 고지 문구는 질문 카드 맨 아래에 따로 보여요.</td></tr></tbody></table>
 
 <figure><img src="../../../.gitbook/assets/정사각형2 예시-my0hrzfv2ccj0.png" alt=""><figcaption></figcaption></figure>
 
-<table><thead><tr><th width="180"></th><th>문구 유형 > 설문형</th><th>이미지 유형 > 정사각형2</th></tr></thead><tbody><tr><td><strong>광고 이미지</strong></td><td>없어요.</td><td>1:1, 1000*1000px 이상</td></tr><tr><td><strong>리드폼 1번 질문 유형</strong></td><td>상관없어요. 객관식이 아니면 <strong>답변하기</strong> 버튼이 보여요.</td><td>객관식만</td></tr><tr><td><strong>브랜드명</strong></td><td>배너 맨 위</td><td>따로 안 보여요.</td></tr><tr><td><strong>버튼</strong></td><td><strong>자세히 보기</strong> 또는 <strong>답변하기</strong></td><td>없음 (배너를 누르면 리드폼으로)</td></tr><tr><td><strong>광고 고지 문구</strong></td><td>소재 심의필, 리드폼 심의필 순으로 배너 아래</td><td>소재 심의필은 이미지 안에, 리드폼 문구는 질문 카드 아래</td></tr></tbody></table>
+<table><thead><tr><th width="220">항목</th><th>정사각형2에서 다른 점</th></tr></thead><tbody><tr><td><strong>노출 조건</strong></td><td>리드폼 1번 질문이 <strong>객관식</strong>일 때만 정사각형2로 보여요. 객관식이 아니면 정사각형2로는 노출되지 않아요. 다른 이미지 유형은 그대로 노출돼요.</td></tr><tr><td><strong>브랜드명</strong></td><td>입력한 브랜드명과 브랜드 로고가 보이지 않아요. 주요·보조 문구나 이미지 안에 브랜드명을 꼭 넣어 주세요.</td></tr><tr><td><strong>질문, 선택지</strong></td><td>리드폼 1번 질문과 답변이 보여요. 질문은 <strong>객관식만</strong> 쓸 수 있어요. 답변은 4개까지 보이고, 5개 이상이면 4번째 칸이 <strong>기타</strong>로 바뀌어요. 작성 기준은 <a href="single-line-banner.md#survey">문구 유형 > 설문형</a>과 같아요.</td></tr><tr><td><strong>광고 고지 문구(심의필)</strong></td><td>소재의 심의필은 지금처럼 이미지 안에 직접 넣어 주세요. 리드폼의 광고 고지 문구는 질문 카드 맨 아래에 따로 보여요.</td></tr></tbody></table>
 
 {% hint style="danger" %}
 **유의사항**
